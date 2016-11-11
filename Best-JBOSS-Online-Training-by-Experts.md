@@ -1,3 +1,5 @@
+![](http://mindmajix.com/wp-content/uploads/2014/10/jboss-online-training.png)
+
 Welcome to the alisononlinetrainings wiki!
 
 jboss from Red Hat supports JBoss open source application server program and related middleware services marketed under the JBoss Enterprise Middleware brand.It leverages community powered enlighten innovation and standalone open source application server program. It enables [web applications](http://mindmajix.com/jboss-training) through single deployment platform. Hybrid connection model accelerates application development and flexible to handle the client loads. It helps in memory management, achieve zero copy transfer of static content.
