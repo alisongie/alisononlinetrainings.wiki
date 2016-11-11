@@ -6,8 +6,8 @@ Course Curriculum:
 •        Deployments on JBOSS
 •        Web Application Administration
 •        JNDI Administration
-•       Database Integration on JBOSS 
-.       Creating multiple instance on single machine 
+•        Database Integration on JBOSS 
+.        Creating multiple instance on single machine 
 .        High Availabilty and Scalability on JBOSS.
 Key Features:
 •         Flexible Timings
