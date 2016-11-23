@@ -2,6 +2,8 @@ MindMajix is the globally professional in IT courses training which emphasize on
 
 SAS is a software suite that alter, manage and retrieve data from a variety of sources and can perform statistical analysis.It provides a graphical point-and-click user interface for non-technical users and more advanced options by the SAS programming language. A PROC step analyses the data consisting of PROC statements called as procedures. 
 Procedures perform analysis and reporting on data sets to produce statistics, analyses and graphics. The data step has executable statements which results in the software taking an action and declarative statements providing instructions to read or alter the data appearance.SAS training enhances capabilities in advanced analysis and predictive modelling.
+
+
 ![](http://mindmajix.com/wp-content/uploads/2015/05/sas-trainings.png)
 
 **Course Curriculum:**
