@@ -5,8 +5,6 @@ MindMajix is the globally professional in IT courses training which emphasize on
 [SAP Business One](http://mindmajix.com/sap-business-one-training) is affordable, intuative, adaptable, easy-to-use business management software designed specifically for 
 small and midsize businesses. It enables you to manage your critical business functions across sales, distribution, and financials. The product is equipped with all the functionality necessary to address the majority of business process requirements. The product also incorporates the core-functionality of the sales and purchase ledger and integrates it into a comprehensive accounting module.
 
- 
-
 **Course Curriculum:**
 
 * SAP Busines overview
