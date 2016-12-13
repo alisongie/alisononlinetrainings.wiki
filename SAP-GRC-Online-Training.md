@@ -3,7 +3,10 @@ MindMajix is the globally professional in IT courses training which emphasize on
 **About Course:**
 SAP GRC is designed to synchronize information across governance, risk management and compliance. It create an effective information sharing and reporting and avoid wasteful overlaps. The GRC software allows publicly-held companies to integrate and manage IT operations that are subject to regulation. GRC typically encompasses activities such as corporate governance, enterprise risk management (ERM) and corporate compliance with applicable laws and regulations. 
 
+![](http://mindmajix.com/wp-content/uploads/2014/10/sap-grc-trainings.png)
+
 **Course Curriculum:**
+
 .    SAP GRC Training Overview
 .    SAP GRC Access control risk analysis and remediation(RAR)
 .    SAP GRC Access control complaint user provisioning
@@ -11,6 +14,7 @@ SAP GRC is designed to synchronize information across governance, risk managemen
 .    SAP GRC Access control enterprise role management
 
 **Key Features:**
+
 ·     Flexible Timings
 ·     Certified & Industry Experts Trainers
 ·     Multiple Training Delivery Models
