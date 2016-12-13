@@ -6,7 +6,7 @@ SAP GRC is designed to synchronize information across governance, risk managemen
 
 ![](http://mindmajix.com/wp-content/uploads/2014/10/sap-grc-trainings.png)
 
-**Course Curriculum:
+**Course Curriculum:**
 
 * SAP GRC Training Overview
 * SAP GRC Access control risk analysis and remediation(RAR)
@@ -31,7 +31,8 @@ SAP GRC is designed to synchronize information across governance, risk managemen
 
 **Contact Details:**
 
-INDIA: +91-9246333245; USA: +1-201 3780 518
+INDIA: +91-9246333245; 
+USA: +1-201 3780 518
 Email: info@mindmajix.com
 
 Website: [ http://mindmajix.com/]( http://mindmajix.com/)
