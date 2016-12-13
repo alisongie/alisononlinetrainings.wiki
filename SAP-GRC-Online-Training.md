@@ -30,7 +30,10 @@ SAP GRC is designed to synchronize information across governance, risk managemen
 * Placement Assistance.
 
 **Contact Details:**
+
 INDIA: +91-9246333245; USA: +1-201 3780 518
 Email: info@mindmajix.com
+
 Website: [ http://mindmajix.com/]( http://mindmajix.com/)
+
 [http://mindmajix.com/sap-grc-training](http://mindmajix.com/sap-grc-training)
