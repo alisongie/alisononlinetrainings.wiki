@@ -8,6 +8,7 @@ MongoDB Training course makes you an expert in using MongoDB and get thorough wi
 ![](http://mindmajix.com/wp-content/uploads/2015/01/MongoDB.png)
  
 **Course Curriculum:**
+
 . MongoDB design goals, architecture and installation
 . MongoDB crud operations
 . schema design and data modelling in mongoDB
@@ -18,6 +19,7 @@ MongoDB Training course makes you an expert in using MongoDB and get thorough wi
 . Project additional concepts and case studies in mongoDB  
 
 **Key Features:**
+
 ·  Flexible Timings
 ·  Certified & Industry Experts Trainers
 ·  Multiple Training Delivery Models
@@ -32,7 +34,10 @@ MongoDB Training course makes you an expert in using MongoDB and get thorough wi
 ·  Placement Assistance.
 
 **Contact Details:**
+
 INDIA: +91-9246333245; USA: +1-201 3780 518
+
 Email: info@mindmajix.com
+
 Website: [http://mindmajix.com/](http://mindmajix.com/)
 
