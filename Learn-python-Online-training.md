@@ -4,8 +4,7 @@ MindMajix is the globally professional in IT courses training which emphasize on
 
 Python is an open source high-level programming language which is intended to enable clear programs. It supports multiple programming paradigms like object-oriented and functional programming and features as of a dynamic type system and automatic memory management. Python acts as a shell which is highly extensible and implementations can function as a command line interpreter. It is used by data scientists for building and using machine learning applications and also used by YouTube ad Dropbox.
 
-(http://mindmajix.com/wp-content/uploads/2014/10/python-online-training.png)
-
+![](http://mindmajix.com/wp-content/uploads/2014/10/python-online-training.png)
 **Course Curriculum:**
 
 · Overview of Python
