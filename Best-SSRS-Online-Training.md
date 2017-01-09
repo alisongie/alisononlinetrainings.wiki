@@ -10,31 +10,53 @@ of ready-to-use tools and services to help you create, deploy, and manage report
 **Course Curriculum:**
 
 . Introduction to SSRS & Usage
+
 . Report Planning and Design
+
 . Report Datasets and joins 
+
 . Report Design and SubReports
+
 . Report Parameters & Usage
+
 . Enterprise Reports in SSRS
+
 . Map Reports and Cube Reports
+
 . Report Builder & Power view
+
 . Report Management Options
+
 . Subscrptions and Report Builder
+
 . Report Security and Upgrades
+
 . Power View with SSRS
 
 **Key Features:**
 
 ·  Flexible Timings
+
 ·  Certified & Industry Experts Trainers
+
 ·  Multiple Training Delivery Models
+
 ·  Customize Course
+
 ·  24/7 Support
+
 ·  Hands On Experience
+
 ·  Real Time Use Cases
+
 ·  Q&A with Trainers
+
 ·  Small Batches (1to5)
+
 ·  Flexible Payments
+
 ·  Job Support
+
 ·  Placement Assistance.
 
 **Contact Details:**
