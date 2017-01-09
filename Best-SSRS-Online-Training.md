@@ -7,9 +7,6 @@ Dash Boards.Mindmajix SSRS Training – SQL Server Reporting Services (SSRS) is 
 The SSRS service provides a unique interface into Microsoft Visual Studio so thatdevelopers as well as SQL administrators can connect to SQL databases and use SSRS tools to format SQL reports in many complex ways. SSRS provides a full range 
 of ready-to-use tools and services to help you create, deploy, and manage reports for your organization.
 
-[http://mindmajix.com/wp-content/uploads/2014/07/ssrs-trainings.png](http://mindmajix.com/wp-content/uploads/2014/07/ssrs-trainings.png)
-
-
 **Course Curriculum:**
 
 . Introduction to SSRS & Usage
