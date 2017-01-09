@@ -5,16 +5,27 @@ MindMajix is the globally professional in IT courses training which emphasize on
 **Key Features:**
 
 ·   Flexible Timings
+
 ·   Certified & Industry Experts Trainers
+
 ·   Multiple Training Delivery Models
+
 ·   Customize Course
+
 ·   24/7 Support
+
 ·   Hands On Experience
+
 ·   Real Time Use Cases
+
 ·   Q&A with Trainers
+
 ·   Small Batches (1to5)
+
 ·   Flexible Payments
+
 ·   Job Support
+
 ·   Placement Assistance.
 
 **About Course:**
@@ -25,15 +36,25 @@ MindMajix is the globally professional in IT courses training which emphasize on
 
 **SAP solutions include a number of functional modules, which support transactions to execute key business processes, such as −**
 Financial Accounting (FI)
+
 Financial Supply Chain Management (FSCM)
+
 Controlling (CO)
+
 Materials Management (MM)
+
 Sales and Distribution (SD)
+
 Logistics Execution (LE)
+
 Production Planning (PP)
+
 Quality Management (QM)
+
 Plant Maintenance (PM)
+
 Project System (PS)
+
 Human Resources (HR)
 
 **Contact Details:**
