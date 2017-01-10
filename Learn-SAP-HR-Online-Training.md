@@ -6,7 +6,7 @@ MindMajix is the globally professional in IT courses training which emphasize on
 
 SAP HR Training emphasis on quality and conceptual training which enable individuals to effectively manage information about the employees in the organization and helps to explore the skills.SAP HR is a SAP module developed and customized by ABAP codes that deal with employee records. The records have the information to make decisions by managers based on data. HR software streamlines and automates record-keeping processes, a framework for HR staff to manage benefits of administration and payroll and document. It is an approach to employee staffing whose current value can be measured and future value can be enhanced through investment. An organization supports HR provides employees with defined and consistently communicated performance expectations.
 
-[http://mindmajix.com/wp-content/uploads/2014/10/sap-hr-online-training.png](http://mindmajix.com/wp-content/uploads/2014/10/sap-hr-online-training.png)
+![http://mindmajix.com/wp-content/uploads/2014/10/sap-hr-online-training.png](http://mindmajix.com/wp-content/uploads/2014/10/sap-hr-online-training.png)
 
 **Course Curriculum:**
 
