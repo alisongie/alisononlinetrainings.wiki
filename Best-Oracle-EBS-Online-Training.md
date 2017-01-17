@@ -16,36 +16,67 @@ Oracle Product Specific Skill set: Once you have above skills, you need to read 
 
 
 **Course Curriculum:**
+
 . What is Oracle e-business suite?
+
 . What are the benefits?
+
 . Creating additional revenue
+
 . Researching the opportunities
+
 . Customer relationship management
+
 . Distribution and logistics
+
 . Website concepts
+
 . The Database
+
 . Getting a website name
+
 . Choosing and preparing web content
+
 . About Protecting & Security
+
 . Maintaining e-business systems
+
 . Website content maintenance
+
 . About Improving and Evaluating your e-business
 
 **Key Features:**
+
 ·   Flexible Timings
+
 ·   Certified & Industry Experts Trainers
+
 ·   Multiple Training Delivery Models
+
 ·   Customize Course
+
 ·   24/7 Support
+
 ·   Hands On Experience
+
 ·   Real Time Use Cases
+
 ·   Q&A with Trainers
+
 ·   Small Batches (1to5)
+
 ·   Flexible Payments
+
 ·   Job Support
+
 ·   Placement Assistance.
 
 **Contact Details:**
-INDIA: +91-9246333245; USA: +1-201 3780 518
+
+INDIA: +91-9246333245; 
+
+USA: +1-201 3780 518
+
 Email: info@mindmajix.com
+
 Website:[ http://mindmajix.com/]( http://mindmajix.com/)
