@@ -10,28 +10,47 @@ Discovery tool for the Enterprise. QlikView will however fit into being a Dashbo
 **Course Curriculum:**
 
 . Qlik Sense Introduction & Installation
+
 . Starting QlikSense
+
 . Designing Visualizations
+
 . Using Expressions In Visualizations
+
 . Manage Data
+
 . Creating A Data Model
+
 . Advanced Data Modelling
+
 . Collaborate In Qlik Sense
+
 . Qlik Sense Security.
 
 **Key Features:**
 
 · Flexible Timings
+
 · Certified & Industry Experts Trainers
+
 · Multiple Training Delivery Models
+
 · Customize Course
+
 · 24/7 Support
+
 · Hands On Experience
+
 · Real Time Use Cases
+
 · Q&A with Trainers
+
 · Small Batches (1to5)
+
 · Flexible Payments
+
 · Job Support
+
 · Placement Assistance.
 
 **Contact Details:**
