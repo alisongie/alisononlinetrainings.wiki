@@ -11,20 +11,33 @@ The Boomi AtomSphere integration platform as a service is 100 percent native clo
 **Key Features:**
 
 ·  Flexible Timings
+
 ·  Certified & Industry Experts Trainers
+
 ·  Multiple Training Delivery Models
+
 ·  Customize Course
+
 ·  24/7 Support
+
 ·  Hands On Experience
+
 ·  Real Time Use Cases
+
 ·  Q&A with Trainers
+
 ·  Small Batches (1to5)
+
 ·  Flexible Payments
+
 ·  Job Support
+
 ·  Placement Assistance.
 
 **Contact Details:**
-INDIA: +91-9246333245; USA: +1-201 3780 518
+
+INDIA: +91-9246333245; 
+USA: +1-201 3780 518
 Email: info@mindmajix.com
 Website: [http://mindmajix.com/](http://mindmajix.com/)
 
