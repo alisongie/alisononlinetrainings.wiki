@@ -56,6 +56,4 @@ Email: info@mindmajix.com
 
 Url: [http://mindmajix.com/sap-pm-training](http://mindmajix.com/sap-pm-training)
 
-Website:http://mindmajix.com/
-[http://mindmajix.com/](http://mindmajix.com/)
-
+Website:[http://mindmajix.com/](http://mindmajix.com/)
