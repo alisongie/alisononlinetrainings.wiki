@@ -51,8 +51,11 @@ SAP PM (Plant Maintenance) is a module that handles the maintenance of equipment
 **For Free Demo Please Contact:**
 
 USA: +1- 201 378 0518, INDIA: +91 9246333245
+
 Email: info@mindmajix.com
+
 Url: [http://mindmajix.com/sap-pm-training](http://mindmajix.com/sap-pm-training)
+
 Website:http://mindmajix.com/
 [http://mindmajix.com/](http://mindmajix.com/)
 
