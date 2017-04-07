@@ -9,26 +9,43 @@ SAP PM (Plant Maintenance) is a module that handles the maintenance of equipment
 **SAP PM Training Curriculum:**
 
 -Classifying Plant Maintenance from a Business perspective
+
 -Getting Started with Release 4.6
+
 -Objects in R/3 PM
+
 -Breakdown Maintenance and Corrective Maintenance
+
 -Planned Maintenance Tasks of the PM Technician
+
 -Integrative Aspects
+
 -Interfaces to Non-SAP Systems
 
 **Key Features:**
 
 -Flexible Timings
+
 -Certified & Industry Experts Trainers
+
 -Multiple Training Delivery Models
+
 -Customize Course
+
 -24/7 Support
+
 -Hands On Experience
+
 -Real Time Use Cases
+
 -Q&A with Trainers
+
 -Small Batches (1to5)
+
 -Flexible Payments
+
 -Job Support
+
 -Placement Assistance
 
 **For Free Demo Please Contact:**
