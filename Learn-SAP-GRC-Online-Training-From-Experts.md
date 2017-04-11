@@ -8,41 +8,41 @@ SAP GRC is designed to synchronize information across governance, risk managemen
 
 **Course Curriculum:**
 
-Course Overview
+* Course Overview
 
-SAP GRC Access Control Risk Analysis and Remediation (RAR)
+* SAP GRC Access Control Risk Analysis and Remediation (RAR)
 
-SAP GRC Access Control Compliant User Provisioning
+* SAP GRC Access Control Compliant User Provisioning
 
-SAP GRC Access Control Super user Privilege Management
+* SAP GRC Access Control Super user Privilege Management
 
-SAP GRC Access Control Enterprise Role Management
+* SAP GRC Access Control Enterprise Role Management
 
 **Key Features:**
 
--Flexible Timings
+* -Flexible Timings
 
--Certified & Industry Experts Trainers
+* -Certified & Industry Experts Trainers
 
--Multiple Training Delivery Models
+* -Multiple Training Delivery Models
 
--Customize Course
+* -Customize Course
 
--24/7 Support
+* -24/7 Support
 
--Hands On Experience
+* -Hands On Experience
 
--Real Time Use Cases
+* -Real Time Use Cases
 
--Q&A with Trainers
+* -Q&A with Trainers
 
--Small Batches (1to5)
+* -Small Batches (1to5)
 
--Flexible Payments
+* -Flexible Payments
 
--Job Support
+* -Job Support
 
--Placement Assistance
+* -Placement Assistance
 
 **For Free Demo Please Contact:**
 
