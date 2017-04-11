@@ -9,32 +9,51 @@ SAP GRC is designed to synchronize information across governance, risk managemen
 **Course Curriculum:**
 
 Course Overview
+
 SAP GRC Access Control Risk Analysis and Remediation (RAR)
+
 SAP GRC Access Control Compliant User Provisioning
+
 SAP GRC Access Control Super user Privilege Management
+
 SAP GRC Access Control Enterprise Role Management
 
 **Key Features:**
 
 -Flexible Timings
+
 -Certified & Industry Experts Trainers
+
 -Multiple Training Delivery Models
+
 -Customize Course
+
 -24/7 Support
+
 -Hands On Experience
+
 -Real Time Use Cases
+
 -Q&A with Trainers
+
 -Small Batches (1to5)
+
 -Flexible Payments
+
 -Job Support
+
 -Placement Assistance
 
 **For Free Demo Please Contact:**
 
 USA: +1- 201 378 0518, 
+
 INDIA: +91 9246333245
+
 Email: info@mindmajix.com
+
 Url:[http://mindmajix.com/sap-grc-training](http://mindmajix.com/sap-grc-training)
+
 Website:[http://mindmajix.com/](http://mindmajix.com/)
 
 
