@@ -1,10 +1,13 @@
 **Get the Best Institute for Oracle Golden Gate:**
+
 MindMajix is the globally professional in IT courses training which emphasize on hands-on experience with examples from real-time scenarios by experts.It is the largest provider of high quality online training courses. It is conceptualized and initiated by several multidisciplinary and ingenious software technocrats having a combined experience of more than 10 yrs in the industry.
 
 **About Oracle GoldenGate Training:**
+
 Oracle GoldenGate Training online course is designed to make you an expert in gathering and examine the evidence to solve problems, diagnose their cause and find methods of solution to troubleshoot the issue using GoldenGate software.
 
 **Course Curriculum:**
+
 * Introduction to Oracle Golden Gate
 * Installing Oracle Golden Gate
 * Oracle Golden Gate Technology and Architecture
@@ -15,6 +18,7 @@ Oracle GoldenGate Training online course is designed to make you an expert in ga
 * Oracle Golden Gate Commands
 
 **Key Features:**
+
 * -Flexible Timings
 * -Certified & Industry Experts Trainers
 * -Multiple Training Delivery Models
