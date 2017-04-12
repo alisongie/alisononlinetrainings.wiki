@@ -29,8 +29,12 @@ Oracle GoldenGate Training online course is designed to make you an expert in ga
 * -Placement Assistance
 
 **For Free Demo Please Contact:**
+
 USA: +1- 201 378 0518, INDIA: +91 9246333245
+
 Email: info@mindmajix.com
+
 Url:[ http://mindmajix.com/oracle-goldengate-training]( http://mindmajix.com/oracle-goldengate-training)
+
 Website:[http://mindmajix.com/](http://mindmajix.com/)
 
