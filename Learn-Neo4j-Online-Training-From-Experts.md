@@ -10,23 +10,37 @@ Neo4j is an open-source NoSQL graph database implemented in Java, Scala and acce
 **Key Features:**
 
 -Flexible Timings
+
 -Certified & Industry Experts Trainers
+
 -Multiple Training Delivery Models
+
 -Customize Course
+
 -24/7 Support
+
 -Hands On Experience
+
 -Real Time Use Cases
+
 -Q&A with Trainers
+
 -Small Batches (1to5)
+
 -Flexible Payments
+
 -Job Support
+
 -Placement Assistance
 
 **For Free Demo Please Contact:**
 
 USA: +1- 201 378 0518, INDIA: +91 9246333245
+
 Email: info@mindmajix.com
+
 Url:[https://mindmajix.com/neo4j-training](https://mindmajix.com/neo4j-training)
+
 Website:[http://mindmajix.com/](http://mindmajix.com/)
 
 
