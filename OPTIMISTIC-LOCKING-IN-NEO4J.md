@@ -1,6 +1,6 @@
 Optimistic locking is a technique commonly employed with relational databases to control concurrent access to data. It is common for user interactions to span over multiple system transactions (web and database) and rather than locking the data, which might impact performance, optimistic locking allows to detect write conflicts to ensure that the system stays consistent. For this to be efficient, the possibility of conflicts over the same data should be fairly low. 
 
-Optimistic locking in [Neo4j](https://mindmajix.com/neo4j-training):
+[Optimistic locking in Neo4j:](https://mindmajix.com/neo4j-training)
 
 Optimistic locking is typically implemented using a timestamp or a version number to determine when committing updates to the database whether the version held in the database has been modified by a different transaction. If there is a conflict, the timestamps - or version numbers - will differ, in which case the application can decide to abort the transaction or to the conflicting versions to the user to resolve the conflict, for example. 
 
