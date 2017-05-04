@@ -12,7 +12,7 @@ We need first to add a timestamp when we create a new node. This is easily done 
 
 create n:Person {name: "Bob", updated: timestamp()}
 return n
-view raw1 hosted with ❤ by GitHub
+
 
 When the node needs to be updated, we can add a condition on the "updated" property to the query to ensure that we are not overriding a different version. Assuming the "updated" property was initially set to 1369167566868, the following request will update the node only if the timestamp matches. 
 
@@ -21,7 +21,6 @@ where n.name = "Bob"
 and n.updated = 1369253063366
 set n.title = "The Bat", n.updated = timestamp()
 return count(n)
-view raw2 hosted with ❤ by GitHub
 
 The application logic would need a way to find out whether the query resulted in an update or not. Therefore the previous query returns the count of the updated nodes, which we can safely expect to be 1 in this case. Executing the same statement again will result in no update and 0 will be returned. 
 Alternatively, we could have returned the node itself, true/false or anything else that fulfills the same goal. 
@@ -32,7 +31,7 @@ Let's create another node to keep Bob company.
 
 create n:Person {name: "Fred", title: "The Cat", updated: timestamp()}
 return n
-view raw3 hosted with ❤ by GitHub
+
 
 With some imagination we can write something like the following query to create a relationship between the two nodes only if neither have been touched, and to set a new timestamp on the three entities if the update succeeds. 
 
@@ -42,7 +41,7 @@ and b.updated = 1369253064500 and f.updated = 1369254187545
 create b-[r:KNOWS]->f
 set b.updated = timestamp(), f.updated = b.updated, r.updated = b.updated
 return count(r)
-view raw4 hosted with ❤ by GitHub
+
 
 **Optimistic locking and transactions**
 
@@ -57,7 +56,6 @@ In such cases we can use the newly added transaction endpoint to control the tra
     }
   } ]
 }
-view raw5 hosted with ❤ by GitHub
 
 If the update is successful - and assuming the transaction id is 3 - we can commit the transaction by POSTing to http://localhost:7474/db/data/transaction/3/commit. Otherwise, the transaction can be rolled back by sending DELETE to http://localhost:7474/db/data/transaction/3/ 
 Please read more about the new transactional http endpoint to fully understand its behaviour.
