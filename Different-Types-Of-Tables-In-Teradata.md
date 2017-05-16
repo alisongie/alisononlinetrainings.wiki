@@ -58,7 +58,9 @@ CREATE SET TABLE EMPLOYEE ,FALLBACK ,
 UNIQUE PRIMARY INDEX ( EmployeeNo );
 
 Example
+
 The following example creates a table called employee with FALLBACK option. The table contains 5 columns with EmployeeNo as the Unique Primary Index.
+
 CREATE SET TABLE EMPLOYEE,FALLBACK
 (
  EmployeeNo INTEGER,
@@ -71,6 +73,7 @@ CREATE SET TABLE EMPLOYEE,FALLBACK
 UNIQUE PRIMARY INDEX ( EmployeeNo );
 Once the table is created, you can use SHOW TABLE command to view the Definition of
 the table.
+
 SHOW TABLE Employee;
 *** Text of DDL statement returned.
 *** Total elapsed time was 1 second.
@@ -88,16 +91,20 @@ CREATE SET TABLE EMPLOYEE ,FALLBACK ,
  JoinedDate DATE FORMAT 'YYYY-MM-DD',
  DepartmentNo BYTEINT)
 UNIQUE PRIMARY INDEX ( EmployeeNo );
+
 Drop Table
-DROP TABLE command is used to drop a table. When the DROP TABLE is issued, data in
-the table is deleted and the table is dropped.
+DROP TABLE command is used to drop a table. When the DROP TABLE is issued, data inthe table is deleted and the table is dropped.
+
 Following is the generic syntax for DROP TABLE.
 DROP TABLE <tablename>;
+
 Example
 The following example drops the table ‘employee’.
+
 DROP TABLE employee;
 If you run the SHOW TABLE command after this, you will get an error message stating
 that the table doesn’t exist.
+
 SHOW TABLE employee;
 *** Failure 3807 Object 'employee' does not exist.
  Statement# 1, Info =0
