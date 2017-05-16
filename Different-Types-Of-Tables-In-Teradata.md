@@ -25,7 +25,9 @@ CREATE <SET/MULTISET> TABLE <Tablename>
 
 **Example:**
 
+
 The following example creates a table called employee with FALLBACK option. The table contains 5 columns with EmployeeNo as the Unique Primary Index.
+
 
 CREATE SET TABLE EMPLOYEE,FALLBACK
 (
@@ -37,6 +39,7 @@ CREATE SET TABLE EMPLOYEE,FALLBACK
  DepartmentNo BYTEINT
 )
 UNIQUE PRIMARY INDEX ( EmployeeNo );
+
 Once the table is created, you can use SHOW TABLE command to view the Definition of
 the table.
 SHOW TABLE Employee;
